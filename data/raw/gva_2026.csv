@@ -27215,3 +27215,5 @@ incident_id,date,state,city_or_county,address,victims_killed,victims_injured,sus
 3598848,"December 15, 2026",Texas,Dallas,2601 S Airfield Dr,1,0,0,0,0
 3599172,"December 15, 2026",Wisconsin,Milwaukee,4000 block of N Teutonia Ave,0,1,0,0,0
 3599263,"December 15, 2026",Tennessee,Memphis,1500 block of N Trezevant St,0,1,0,0,0
+3599375,"December 15, 2026",Illinois,Naperville,1500 block of Fairway Dr,2,1,1,0,0
+3599396,"December 16, 2026",Delaware,Townsend,1001 Blackbird Landing Rd,1,0,1,0,0
