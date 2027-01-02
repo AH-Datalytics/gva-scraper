@@ -3644,6 +3644,7 @@ date,date_iso,incidents,victims_killed,victims_injured,suspects_killed,suspects_
 "December 25, 2026",2026-12-25,2,1,4,0,0,5
 "December 27, 2026",2026-12-27,1,1,5,0,0,6
 "December 28, 2026",2026-12-28,1,1,0,0,0,1
-"December 29, 2026",2026-12-29,1,1,0,1,0,2
+"December 29, 2026",2026-12-29,2,3,0,1,0,4
 "December 30, 2026",2026-12-30,3,2,6,1,0,9
-"December 31, 2026",2026-12-31,1,0,3,0,0,3
+"December 31, 2026",2026-12-31,2,3,3,1,0,7
+"January 1, 2027",2027-01-01,5,4,16,0,2,22
